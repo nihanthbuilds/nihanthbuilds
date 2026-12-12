@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hey! I'm Nihanth 👋
+
+- 🎓 Computer Science student.
+- 💻 Focused on Java Full Stack Development.
+- ⚙️ Learning Java, Spring Boot, React and SQL.
+- 🚀 Building projects to strengthen my technical skills.
+- 🌱 Interested in AI integration and modern technologies.
 
 <!--
 **nihanthbuilds/nihanthbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
